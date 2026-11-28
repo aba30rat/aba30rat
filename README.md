@@ -1,4 +1,4 @@
-github/workflows/daily.yml## Hi there 👋
+## Hi there 👋
 
 <!--
 **aba30rat/aba30rat** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
